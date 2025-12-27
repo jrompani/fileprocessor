@@ -1,0 +1,176 @@
+{
+	"info": {
+		"_postman_id": "af94f51d-4a02-42e2-8201-f3d08d142108",
+		"name": "KINETIC",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "19017609"
+	},
+	"item": [
+		{
+			"name": "http://localhost:8080/process/start",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"fileType\":\"TXT\",\"inputFolder\":\"input\"}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/process/start",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"process",
+						"start"
+					]
+				},
+				"description": "Generated from cURL: curl -X POST http://localhost:8080/process/start -H \"Content-Type: application/json\" -d \"{\\\"fileType\\\":\\\"TXT\\\",\\\"inputFolder\\\":\\\"input\\\"}\""
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8080/process/status/{processId}",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/process/status/2df2a903-1416-4458-abca-67d55b9cb6b3",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"process",
+						"status",
+						"2df2a903-1416-4458-abca-67d55b9cb6b3"
+					]
+				},
+				"description": "Generated from cURL: curl http://localhost:8080/process/status/{processId}"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8080/process/stop/{processId}",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/process/stop/{processId}",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"process",
+						"stop",
+						"{processId}"
+					]
+				},
+				"description": "Generated from cURL: curl -X POST http://localhost:8080/process/stop/{processId}"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8080/process/list",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/process/list",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"process",
+						"list"
+					]
+				},
+				"description": "Generated from cURL: curl http://localhost:8080/process/list"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8080/process/results/{processId}",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/process/results/{processId}",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"process",
+						"results",
+						"{processId}"
+					]
+				},
+				"description": "Generated from cURL: curl http://localhost:8080/process/results/{processId}"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8080/process/pause/{processId}",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/process/pause/{processId}",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"process",
+						"pause",
+						"{processId}"
+					]
+				},
+				"description": "Generated from cURL: curl -X POST http://localhost:8080/process/pause/{processId}"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:8080/process/resume/{processId}",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/process/resume/{processId}",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"process",
+						"resume",
+						"{processId}"
+					]
+				},
+				"description": "Generated from cURL: curl -X POST http://localhost:8080/process/resume/{processId}"
+			},
+			"response": []
+		}
+	]
+}

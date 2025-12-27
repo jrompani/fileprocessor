@@ -1,0 +1,22 @@
+{
+  "properties": [
+    {
+      "name": "processing.number-of-workers",
+      "type": "java.lang.Integer",
+      "description": "Number of parallel workers for file processing",
+      "defaultValue": 3
+    },
+    {
+      "name": "processing.file-processing-delay-ms",
+      "type": "java.lang.Long",
+      "description": "Delay in milliseconds between processing files",
+      "defaultValue": 5000
+    },
+    {
+      "name": "processing.queue-capacity",
+      "type": "java.lang.Integer",
+      "description": "Maximum capacity of the file processing queue",
+      "defaultValue": 1000
+    }
+  ]
+}
